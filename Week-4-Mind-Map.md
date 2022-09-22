@@ -1,5 +1,7 @@
 ![Week 4 Mind Map for APT 40(1)](https://user-images.githubusercontent.com/70866959/191637842-5d416ab8-35d7-43f9-8202-556d91c58c51.png)
 
+***
+
 ## Environment Creation
 
 ### 1.2
