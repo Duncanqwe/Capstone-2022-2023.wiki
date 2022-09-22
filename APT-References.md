@@ -20,11 +20,6 @@
 7. [A Game Model for Predicting the Attack Path of APT](https://www-computer-org.cobalt.champlain.edu/csdl/proceedings-article/dasc/2014/5079a491/12OmNyRPgKQ)
 > Talks about attack paths for APTs
 ***
-8.
-***
-9.
-***
-10.
-***
-11.
+8. [Modeling the Operational Phases of APT Campaigns](https://www-computer-org.cobalt.champlain.edu/csdl/proceedings-article/csci/2019/558400a096/1jdDWnfJPiM)
+> Talks about APT operational phases
 ***
